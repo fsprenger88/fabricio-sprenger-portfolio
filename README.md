@@ -9,14 +9,13 @@ Este é meu portfólio online desenvolvido para a Atividade Prática da discipli
 
 ## Funcionalidades
 - Design responsivo (funciona em desktop, tablet e smartphone)
-- Menu mobile (hambúrguer)
 - Alternância entre tema claro/escuro
 - Formulário de contato com validação em JavaScript
 - Simulação de envio de mensagem com modal
 - Scroll suave entre seções
 
 ## Como visualizar
-Acesse: 
+Acesse: [https://github.com/fsprenger88/fabricio-sprenger-portfolio]
 
 ## Autor
 Fabrício Sprenger - Estudante de Análise e Desenvolvimento de Sistemas - UNINTER
