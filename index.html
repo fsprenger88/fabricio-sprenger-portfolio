@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Fabrício Sprenger | Portfólio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==================== MENU DE NAVEGAÇÃO ==================== -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="#sobre">Fabrício Sprenger</a>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+                    <li><a href="#formacao" class="nav-link">Formação</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                    <li><button id="theme-toggle" class="theme-btn" aria-label="Alternar tema"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== SEÇÃO: SOBRE MIM ==================== -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-user"></i> Sobre Mim</h2>
+                <div class="sobre-content">
+                    <div class="sobre-texto">
+                        <p>Olá! Meu nome é <strong>Fabrício Sprenger</strong>, sou natural de <strong>São Leopoldo, RS</strong> e atualmente curso <strong>Análise e Desenvolvimento de Sistemas</strong> na <strong>Uninter</strong> (3° semestre).</p>
+                        
+                        <p>Sou estudante de Análise e Desenvolvimento de Sistemas e estou sempre em busca de novos conhecimentos para criar soluções inovadoras.</p>
+                        
+                        <p>Minha paixão por tecnologia começou cedo e hoje busco me especializar em desenvolvimento web, machine learning e boas práticas de engenharia de software.</p>
+                        
+                        <h3>Hobbies e Interesses:</h3>
+                        <ul>
+                            <li><i class="fas fa-book"></i> Leitura de livros técnicos e ficção científica</li>
+                            <li><i class="fas fa-gamepad"></i> Jogos eletrônicos (estratégia e RPG)</li>
+                            <li><i class="fas fa-guitar"></i> Tocar violão nas horas vagas</li>
+                            <li><i class="fas fa-running"></i> Corrida ao ar livre</li>
+                            <li><i class="fas fa-pen-fancy"></i> Praticar diferentes atividades esportivas</li>
+                        </ul>
+                        
+                        <h3>Objetivo Profissional:</h3>
+                        <p>Meu objetivo é me tornar um desenvolvedor de software, contribuindo com projetos que unam inovação tecnológica e impacto social positivo juntamente com meu crescimento profissional e pessoal.</p>
+                    </div>
+                    <div class="sobre-img">
+                        <img src="foto cv.jpg" alt="Perfil Fabrício Sprenger" class="profile-img">
+                        <p style="font-size: 0.8rem; margin-top: 10px; color: var(--text-secondary);">Foto ilustrativa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO: FORMAÇÃO ==================== -->
+        <section id="formacao" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Formação</h2>
+                <div class="formacao-grid">
+                    <div class="formacao-card">
+                        <i class="fas fa-university"></i>
+                        <h3>Formação Acadêmica</h3>
+                        <p><strong>Centro Universitário Internacional UNINTER</strong></p>
+                        <p>Análise e Desenvolvimento de Sistemas</p>
+                        <p>3° Semestre - Cursando (2024-2026)</p>
+                    </div>
+                    
+                    <div class="formacao-card">
+                        <i class="fas fa-language"></i>
+                        <h3>Idiomas</h3>
+                        <p><strong>Português</strong> - Nativo</p>
+                        <p><strong>Inglês</strong> - Intermediário (B1)</p>
+                        <p><em>Em constante evolução através de estudos diários</em></p>
+                    </div>
+                    
+                    <div class="formacao-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Cursos Complementares</h3>
+                        <p>✅ Lógica de Programação (SENAC)</p>
+                        <p>✅ Machine Learning (SENAC)</p>
+                        <p>✅ Versionamento de Código (PUCRS)</p>
+                        <p>✅ Aprendizagem em Comércio (SENAC)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO: PORTFÓLIO ==================== -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-briefcase"></i> Portfólio</h2>
+                <div class="portfolio-grid">
+                    <!-- Projeto 1 -->
+                    <div class="portfolio-card">
+                        <img src="https://via.placeholder.com/400x250/3498db/ffffff?text=Calculadora+JS" alt="Calculadora Interativa">
+                        <div class="portfolio-info">
+                            <h3>📱 Calculadora Interativa</h3>
+                            <p>Aplicação web de calculadora desenvolvida com HTML5, CSS3 e JavaScript puro. Interface moderna e responsiva.</p>
+                            <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+                            <a href="https://github.com/fsprenger88/calculadora-js" target="_blank" class="btn-portfolio"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-portfolio demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Projeto 2 -->
+                    <div class="portfolio-card">
+                        <img src="https://via.placeholder.com/400x250/2ecc71/ffffff?text=To-Do+List" alt="Gerenciador de Tarefas">
+                        <div class="portfolio-info">
+                            <h3>✅ Gerenciador de Tarefas</h3>
+                            <p>Sistema completo com localStorage. Adicione, edite, exclua e marque tarefas como concluídas.</p>
+                            <p><strong>Tecnologias:</strong> HTML, CSS, JS, LocalStorage</p>
+                            <a href="https://github.com/fsprenger88/todo-list" target="_blank" class="btn-portfolio"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-portfolio demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Projeto 3 -->
+                    <div class="portfolio-card">
+                        <img src="https://via.placeholder.com/400x250/e74c3c/ffffff?text=Landing+Page" alt="Landing Page Moderna">
+                        <div class="portfolio-info">
+                            <h3>🌐 Landing Page Moderna</h3>
+                            <p>Página institucional responsiva com design moderno, animações suaves e otimização mobile.</p>
+                            <p><strong>Tecnologias:</strong> HTML5, CSS3 (Flexbox/Grid), JS</p>
+                            <a href="https://github.com/fsprenger88/landing-page-moderna" target="_blank" class="btn-portfolio"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn-portfolio demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 2rem; padding: 1rem; background-color: var(--bg-secondary); border-radius: 8px;">
+                    <p><i class="fas fa-code-branch"></i> Projetos acadêmicos em desenvolvimento. Links serão atualizados em breve.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SEÇÃO: CONTATO ==================== -->
+        <section id="contato" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-envelope"></i> Contato</h2>
+                <div class="contato-wrapper">
+                    <div class="contato-info">
+                        <h3>Vamos conversar!</h3>
+                        <p>Estou sempre aberto a novas oportunidades, colaborações em projetos e networking. Entre em contato através dos canais abaixo ou pelo formulário ao lado.</p>
+                        <ul class="contato-lista">
+                            <li><i class="fas fa-envelope"></i> sprengerfabricio@gmail.com</li>
+                            <li><i class="fab fa-linkedin"></i> linkedin.com/in/fabricio-sprenger/</li>
+                            <li><i class="fab fa-github"></i> github.com/fsprenger88</li>
+                            <li><i class="fas fa-map-marker-alt"></i> São Leopoldo, RS</li>
+                        </ul>
+                    </div>
+                    <div class="contato-form">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="nome"><i class="fas fa-user"></i> Nome *</label>
+                                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                                <small class="error-message" id="nome-error"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> E-mail *</label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                                <small class="error-message" id="email-error"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="mensagem"><i class="fas fa-comment"></i> Mensagem *</label>
+                                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui..." required></textarea>
+                                <small class="error-message" id="mensagem-error"></small>
+                            </div>
+                            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+                        </form>
+                        
+                        <!-- Modal de confirmação -->
+                        <div id="modal" class="modal">
+                            <div class="modal-content">
+                                <span class="modal-close">&times;</span>
+                                <p id="modal-message"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fabrício Sprenger - Portfólio Profissional. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com/fsprenger88" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/fabricio-sprenger/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:sprengerfabricio@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
